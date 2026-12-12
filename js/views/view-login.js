@@ -54,7 +54,7 @@ export function renderLoginView(container) {
             <div style="display: flex; align-items: center; gap: 6px;">
               <span class="pulsing-dot pulsing-dot-green"></span>
               <span>WhatsApp Admin:</span>
-              <a href="https://wa.me/6282342307414?text=Halo%20Admin%20STIT%20Ihsanul%20Fikri,%20saya%20butuh%20bantuan%20login%20SIMPEL-IF" target="_blank" rel="noopener" style="font-weight: 800; color: #15803d; text-decoration: none; font-family: var(--font-mono); letter-spacing: 0.3px;">
+              <a href="https://wa.me/6282342307414?text=Halo%20Admin%20Yayasan%20Tarbiyatul%20Mukmin%20Pabelan,%20saya%20butuh%20bantuan%20login%20SIMPEL-IF" target="_blank" rel="noopener" style="font-weight: 800; color: #15803d; text-decoration: none; font-family: var(--font-mono); letter-spacing: 0.3px;">
                 082342307414 💬
               </a>
             </div>
@@ -186,7 +186,7 @@ export function renderLoginView(container) {
                     <div style="font-size: 0.74rem; color: #15803d;">Admin: <strong style="font-family: var(--font-mono); font-weight: 800; letter-spacing: 0.3px;">082342307414</strong></div>
                   </div>
                 </div>
-                <a href="https://wa.me/6282342307414?text=Halo%20Admin%20STIT%20Ihsanul%20Fikri,%20saya%20butuh%20bantuan%20login%20SIMPEL-IF" target="_blank" rel="noopener" class="btn btn-sm" style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.72rem; padding: 6px 12px; border-radius: var(--radius-md); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; border: none; box-shadow: var(--shadow-sm);">
+                <a href="https://wa.me/6282342307414?text=Halo%20Admin%20Yayasan%20Tarbiyatul%20Mukmin%20Pabelan,%20saya%20butuh%20bantuan%20login%20SIMPEL-IF" target="_blank" rel="noopener" class="btn btn-sm" style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.72rem; padding: 6px 12px; border-radius: var(--radius-md); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; border: none; box-shadow: var(--shadow-sm);">
                   <span>Chat WA 💬</span>
                 </a>
               </div>
@@ -218,7 +218,7 @@ export function renderLoginView(container) {
                 <a href="https://www.stitihsanulfikri.ac.id/" target="_blank" rel="noopener" class="btn btn-sm btn-shimmer" style="background: #ffffff; color: #166534; border: 1px solid #86efac; font-weight: 800; font-size: 0.74rem; padding: 7px 12px; border-radius: var(--radius-md); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;">
                   <span>🌐 Web ↗</span>
                 </a>
-                <a href="https://wa.me/6282342307414?text=Halo%20Admin%20STIT%20Ihsanul%20Fikri,%20saya%20butuh%20bantuan%20layanan%20SIMPEL-IF" target="_blank" rel="noopener" class="btn btn-sm btn-shimmer" style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.74rem; padding: 7px 12px; border-radius: var(--radius-md); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; box-shadow: 0 2px 6px rgba(22,163,74,0.3); border: none;">
+                <a href="https://wa.me/6282342307414?text=Halo%20Admin%20Yayasan%20Tarbiyatul%20Mukmin%20Pabelan,%20saya%20butuh%20bantuan%20layanan%20SIMPEL-IF" target="_blank" rel="noopener" class="btn btn-sm btn-shimmer" style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.74rem; padding: 7px 12px; border-radius: var(--radius-md); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; box-shadow: 0 2px 6px rgba(22,163,74,0.3); border: none;">
                   <span>WA 💬</span>
                 </a>
               </div>
@@ -475,7 +475,7 @@ export function renderLoginView(container) {
               <strong>🎓 Login Mahasiswa:</strong> Masukkan <strong>NIM</strong> resmi dan kata sandi / PIN akun Anda yang telah terdaftar.
             </div>
             <div>
-              <strong>👑 Login Admin:</strong> Masuk menggunakan akun admin resmi yang telah diberikan oleh pihak BAAK / Institut.
+              <strong>👑 Login Admin:</strong> Masuk menggunakan akun admin resmi yang telah diberikan oleh pihak BAAK / Yayasan.
             </div>
           </div>
 
@@ -485,7 +485,7 @@ export function renderLoginView(container) {
               082342307414
             </div>
             <div style="font-size: 0.76rem; color: #15803d; margin-bottom: 14px;">Tersedia untuk panggilan telepon dan konsultasi via WhatsApp</div>
-            <a href="https://wa.me/6282342307414?text=Halo%20Admin%20STIT%20Ihsanul%20Fikri,%20saya%20butuh%20bantuan%20login%20atau%20reset%20password%20SIMPEL-IF" target="_blank" rel="noopener" class="btn btn-primary" style="background: #16a34a; border: none; font-weight: 800; font-size: 0.88rem; padding: 10px 20px; display: inline-flex; align-items: center; gap: 8px; border-radius: var(--radius-md); text-decoration: none; color: #ffffff; box-shadow: 0 2px 6px rgba(22,163,74,0.35);">
+            <a href="https://wa.me/6282342307414?text=Halo%20Admin%20Yayasan%20Tarbiyatul%20Mukmin%20Pabelan,%20saya%20butuh%20bantuan%20login%20atau%20reset%20password%20SIMPEL-IF" target="_blank" rel="noopener" class="btn btn-primary" style="background: #16a34a; border: none; font-weight: 800; font-size: 0.88rem; padding: 10px 20px; display: inline-flex; align-items: center; gap: 8px; border-radius: var(--radius-md); text-decoration: none; color: #ffffff; box-shadow: 0 2px 6px rgba(22,163,74,0.35);">
               <span>💬 Chat WhatsApp Sekarang</span>
             </a>
           </div>

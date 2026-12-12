@@ -5,7 +5,7 @@
  * Version: 5.5.1
  */
 
-const CACHE_NAME = 'simpel-if-v5.5.3';
+const CACHE_NAME = 'simpel-if-v5.5.4';
 
 const STATIC_ASSETS = [
   './',

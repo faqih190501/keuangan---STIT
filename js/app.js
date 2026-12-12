@@ -23,7 +23,7 @@ import { renderPimpinanView } from './views/view-pimpinan.js';
 import { renderLaporanView } from './views/view-laporan.js';
 import { renderAuditLogView } from './views/view-audit-log.js';
 import { renderQrValidatorView } from './views/view-qr-validator.js';
-import { renderLoginView } from './views/view-login.js';
+import { renderLoginView } from './views/view-login.js?v=5.5.4';
 
 // Toast Notification Manager
 class ToastManager {
