@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Export & Print Utilities
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 /**

@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Dashboard Eksekutif Pimpinan & Keuangan (Terpadu)
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * Modul ini terintegrasi penuh menjadi Dashboard Terpadu (Unified Dashboard).
  */
 

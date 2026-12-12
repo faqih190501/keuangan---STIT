@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Audit Trail Log View with Search, Filters & Export
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from '../state.js';

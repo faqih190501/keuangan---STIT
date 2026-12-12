@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Global Modal Dialogs Manager
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from './state.js';
@@ -77,13 +77,13 @@ export class ModalManager {
     const isLunas = invoice.status === 'LUNAS';
     
     // Channel description
-    let paymentChannelDesc = 'Bank Syariah Indonesia (BSI) 1056405743 a.n. STIT IHSANUL FIKRI';
+    let paymentChannelDesc = 'Bank Syariah Indonesia (BSI) 1056405743 a.n. YAYASAN TARBIYATUL MUKMIN PABELAN';
     if (invoice.paymentMethod === 'QRIS_NATIONAL') {
       paymentChannelDesc = 'QRIS Dinamis Standar Nasional (NMID: ID10200392019)';
     } else if (invoice.paymentMethod === 'KASIR_TUNAI') {
       paymentChannelDesc = 'Kasir Keuangan Tunai Kampus STIT-IF Magelang';
     } else if (invoice.paymentMethod === 'VA_BSI') {
-      paymentChannelDesc = 'BSI Virtual Account 1056405743 a.n. STIT IHSANUL FIKRI';
+      paymentChannelDesc = 'BSI Virtual Account 1056405743 a.n. YAYASAN TARBIYATUL MUKMIN PABELAN';
     }
 
     // Prodi full title
@@ -109,14 +109,14 @@ export class ModalManager {
         <!-- Text Lingkar Atas: SEKOLAH TINGGI ILMU TARBIYAH -->
         <text font-size="7" font-weight="900" fill="${stampColor}" letter-spacing="1.1px" font-family="'Plus Jakarta Sans', Arial, sans-serif" opacity="0.95">
           <textPath href="#stampUpperPath" startOffset="50%" text-anchor="middle">
-            SEKOLAH TINGGI ILMU TARBIYAH
+            YAYASAN TARBIYATUL MUKMIN
           </textPath>
         </text>
         
-        <!-- Text Lingkar Bawah: ★ IHSANUL FIKRI MAGELANG ★ -->
+        <!-- Text Lingkar Bawah: ★ PABELAN MAGELANG ★ -->
         <text font-size="6.6" font-weight="900" fill="${stampColor}" letter-spacing="0.9px" font-family="'Plus Jakarta Sans', Arial, sans-serif" opacity="0.95">
           <textPath href="#stampLowerPath" startOffset="50%" text-anchor="middle">
-            ★ IHSANUL FIKRI MAGELANG ★
+            ★ PABELAN MAGELANG ★
           </textPath>
         </text>
         
@@ -124,7 +124,7 @@ export class ModalManager {
         <text x="14.5" y="62" font-size="7" font-weight="900" fill="${stampColor}" text-anchor="middle">★</text>
         <text x="105.5" y="62" font-size="7" font-weight="900" fill="${stampColor}" text-anchor="middle">★</text>
 
-        <!-- Lingkaran Bingkai Logo STIT Ihsanul Fikri -->
+        <!-- Lingkaran Bingkai Logo Yayasan Tarbiyatul Mukmin Pabelan -->
         <circle cx="60" cy="37.5" r="16" fill="#ffffff" fill-opacity="0.96" stroke="${stampColor}" stroke-width="1" stroke-dasharray="2,1.5" opacity="0.85" />
         
         <!-- Logo Resmi STIT-IF -->
@@ -151,7 +151,7 @@ export class ModalManager {
       </svg>
     `;
 
-    title.innerHTML = `🧾 Salinan Dokumen Kwitansi Elektronik — STIT Ihsanul Fikri`;
+    title.innerHTML = `🧾 Salinan Dokumen Kwitansi Elektronik — Yayasan Tarbiyatul Mukmin Pabelan`;
     
     body.innerHTML = `
       <div class="receipt-modal-container">
@@ -188,7 +188,7 @@ export class ModalManager {
 
             <!-- Background Security Watermark -->
             <div class="receipt-watermark">
-              STIT IHSANUL FIKRI
+              YAYASAN TARBIYATUL MUKMIN PABELAN
               <span class="receipt-watermark-sub">OFFICIAL FINANCIAL DOCUMENT</span>
             </div>
 
@@ -219,8 +219,7 @@ export class ModalManager {
             <div class="receipt-header-kop">
               <img src="./assets/images/logo.png" alt="Logo STIT-IF" class="receipt-kop-logo">
               <div class="receipt-kop-text">
-                <div class="kop-yayasan">YAYASAN TARBIYATUL MUKMIN PABELAN</div>
-                <div class="kop-institution">SEKOLAH TINGGI ILMU TARBIYAH (STIT) IHSANUL FIKRI</div>
+                <div class="kop-institution">YAYASAN TARBIYATUL MUKMIN PABELAN</div>
                 <div class="kop-accreditation">STATUS TERAKREDITASI KEMENTERIAN AGAMA RI & BAN-PT</div>
                 <div class="kop-prodi-info">Program Studi: S1 Bimbingan Konseling Pendidikan Islam (BKPI) &bull; S1 Pendidikan Islam Anak Usia Dini (PIAUD)</div>
                 <div class="kop-address">Kampus: Pabelan 1, Pabelan, Kec. Mungkid, Kabupaten Magelang, Jawa Tengah 56512<br>Telp/WA: 082342307414 &bull; Web: <a href="https://www.stitihsanulfikri.ac.id/" target="_blank" rel="noopener" style="color: inherit; font-weight: 700; text-decoration: underline;">www.stitihsanulfikri.ac.id</a> &bull; Email: stit.ihsanulfikri@ac.id</div>
@@ -239,7 +238,7 @@ export class ModalManager {
             <!-- Receipt Title -->
             <div class="receipt-title-box">
               <h2 class="receipt-title-heading">KWITANSI BUKTI PEMBAYARAN SAH</h2>
-              <div class="receipt-title-sub">OFFICIAL FINANCIAL PAYMENT RECEIPT &bull; SIMPEL-IF STIT IHSANUL FIKRI</div>
+              <div class="receipt-title-sub">OFFICIAL FINANCIAL PAYMENT RECEIPT &bull; SIMPEL-IF YAYASAN TARBIYATUL MUKMIN PABELAN</div>
             </div>
 
             <!-- Receipt Metadata & Verification Tag -->
@@ -379,7 +378,7 @@ export class ModalManager {
                     <span>🛡️</span>
                     <span>QR Code Keabsahan Resmi</span>
                   </div>
-                  <div>Pindai kode QR untuk memvalidasi keaslian dokumen pada pangkalan data <strong>SIMPEL-IF STIT Ihsanul Fikri</strong>.</div>
+                  <div>Pindai kode QR untuk memvalidasi keaslian dokumen pada pangkalan data <strong>SIMPEL-IF Yayasan Tarbiyatul Mukmin Pabelan</strong>.</div>
                   <div class="receipt-qr-hash">Token: ${invoice.receiptNumber || invoice.id} &bull; ${invoice.id.slice(-6)}</div>
                 </div>
               </div>
@@ -388,7 +387,7 @@ export class ModalManager {
               <div class="receipt-signature-box">
                 <div class="signature-date">Magelang, ${paymentDateFormatted}</div>
                 <div class="signature-role">
-                  a.n. Pimpinan STIT Ihsanul Fikri<br>
+                  a.n. Pimpinan Yayasan Tarbiyatul Mukmin Pabelan<br>
                   ${admin.title || 'Bendahara Penerimaan Kampus'},
                 </div>
                 <div class="signature-space">
@@ -403,13 +402,13 @@ export class ModalManager {
             <!-- Doa Ta'awun Pembayaran Berkah -->
             <div class="receipt-doa-taawun">
               <span>🤲</span>
-              <span>"Jazakumullahu Khairan Katsiran atas pembayaran biaya perkuliahan di STIT Ihsanul Fikri. Semoga menjadi ilmu yang bermanfaat dan berkah fiddunya wal akhirah."</span>
+              <span>"Jazakumullahu Khairan Katsiran atas pembayaran biaya perkuliahan di Yayasan Tarbiyatul Mukmin Pabelan. Semoga menjadi ilmu yang bermanfaat dan berkah fiddunya wal akhirah."</span>
             </div>
 
             <!-- Legal Notice & Security Footer -->
             <div class="receipt-legal-footer">
               <div class="receipt-legal-text">
-                <strong>CATATAN HUKUM:</strong> Dokumen ini merupakan bukti pembayaran elektronik resmi yang diterbitkan secara sah oleh Sistem Informasi Manajemen Pembayaran Elektronik (SIMPEL-IF) STIT Ihsanul Fikri Magelang. Keaslian dokumen dijamin secara kriptografis dan dilindungi Undang-Undang Republik Indonesia Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (UU ITE) Pasal 5 Ayat 1 & 2. Harap simpan kwitansi ini untuk kelengkapan administrasi akademik, registrasi semester, dan yudisium.
+                <strong>CATATAN HUKUM:</strong> Dokumen ini merupakan bukti pembayaran elektronik resmi yang diterbitkan secara sah oleh Sistem Informasi Manajemen Pembayaran Elektronik (SIMPEL-IF) Yayasan Tarbiyatul Mukmin Pabelan Magelang. Keaslian dokumen dijamin secara kriptografis dan dilindungi Undang-Undang Republik Indonesia Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (UU ITE) Pasal 5 Ayat 1 & 2. Harap simpan kwitansi ini untuk kelengkapan administrasi akademik, registrasi semester, dan yudisium.
               </div>
               <div class="receipt-audit-trail">
                 <span>ID Invoice: ${invoice.id}</span>
@@ -431,7 +430,7 @@ export class ModalManager {
     const waText = encodeURIComponent(
       `*بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ*\n` +
       `*KWITANSI PEMBAYARAN ELEKTRONIK RESMI*\n` +
-      `*STIT IHSANUL FIKRI MAGELANG*\n\n` +
+      `*YAYASAN TARBIYATUL MUKMIN PABELAN MAGELANG*\n\n` +
       `📄 *No. Kwitansi:* ${invoice.receiptNumber || invoice.id}\n` +
       `👤 *Nama Mahasiswa:* ${student.name}\n` +
       `🎓 *NIM:* ${student.nim}\n` +
@@ -441,7 +440,7 @@ export class ModalManager {
       `📅 *Tanggal:* ${paymentDateFormatted}\n` +
       `🏛️ *Kanal:* ${paymentChannelDesc}\n\n` +
       `🛡️ *Cek Keaslian Dokumen & QR Code:* ${verificationUrl}\n\n` +
-      `_Kwitansi ini diterbitkan secara sah oleh Bagian Keuangan STIT Ihsanul Fikri._`
+      `_Kwitansi ini diterbitkan secara sah oleh Bagian Keuangan Yayasan Tarbiyatul Mukmin Pabelan._`
     );
 
     footer.innerHTML = `
@@ -462,7 +461,7 @@ export class ModalManager {
     // Copy helper function
     const copyReceiptSummary = () => {
       const summaryText = 
-        `KWITANSI PEMBAYARAN RESMI STIT IHSANUL FIKRI MAGELANG\n` +
+        `KWITANSI PEMBAYARAN RESMI YAYASAN TARBIYATUL MUKMIN PABELAN MAGELANG\n` +
         `Yayasan        : Yayasan Tarbiyatul Mukmin Pabelan\n` +
         `Nomor Kwitansi : ${invoice.receiptNumber || invoice.id}\n` +
         `Nama Mahasiswa : ${student.name}\n` +
@@ -916,7 +915,7 @@ export class ModalManager {
     body.innerHTML = `
       <form id="form-add-override">
         <div class="form-group">
-          <label class="form-label">Pilih Mahasiswa STIT Ihsanul Fikri <span class="required">*</span></label>
+          <label class="form-label">Pilih Mahasiswa Yayasan Tarbiyatul Mukmin Pabelan <span class="required">*</span></label>
           <select class="filter-select" id="override-student-select" style="width: 100%;" required>
             ${state.students.map(s => `
               <option value="${s.nim}">${s.name} (NIM: ${s.nim}) - ${s.prodi} Sem ${s.semester}</option>
@@ -994,7 +993,7 @@ export class ModalManager {
     card.classList.remove('modal-xl');
     card.classList.add('modal-lg');
 
-    title.textContent = `+ Tambah Mahasiswa Baru STIT Ihsanul Fikri (Auto-Tagging)`;
+    title.textContent = `+ Tambah Mahasiswa Baru Yayasan Tarbiyatul Mukmin Pabelan (Auto-Tagging)`;
 
     body.innerHTML = `
       <form id="form-add-student">
@@ -1831,7 +1830,7 @@ export class ModalManager {
     const senderAccName = verif?.senderAccountName || verif?.studentName || student.name;
     const senderAccNum = verif?.senderAccountNumber || ('52' + String(student.nim).padStart(8, '0'));
     const destAccNum = '1056405743';
-    const destAccName = 'STIT IHSANUL FIKRI';
+    const destAccName = 'YAYASAN TARBIYATUL MUKMIN PABELAN';
     const destBankName = 'BANK SYARIAH INDONESIA (451)';
 
     const trxDate = verif?.submittedAt || verif?.paymentDate || invoice?.paymentDate || invoice?.createdDate || new Date().toISOString();
@@ -2114,7 +2113,7 @@ export class ModalManager {
     const approveBtn = footer.querySelector('#btn-modal-approve-proof');
     if (approveBtn && verif) {
       approveBtn.addEventListener('click', () => {
-        const confirmApprove = confirm(`Setujui pembayaran transfer untuk ${student.name} sebesar ${formatRupiah(amount)}?\n\nKwitansi resmi STIT Ihsanul Fikri akan langsung diterbitkan.`);
+        const confirmApprove = confirm(`Setujui pembayaran transfer untuk ${student.name} sebesar ${formatRupiah(amount)}?\n\nKwitansi resmi Yayasan Tarbiyatul Mukmin Pabelan akan langsung diterbitkan.`);
         if (confirmApprove) {
           const res = BillingEngine.approveManualPayment(verif.id, 'Bukti transfer valid dan sesuai dengan mutasi rekening BSI STIT-IF.');
           if (res.success) {
@@ -2304,7 +2303,7 @@ export class ModalManager {
             </div>
           </div>
           <div style="text-align: right;">
-            <span class="badge" style="background: #3b82f6; color: #ffffff; font-weight: 800; font-size: 0.74rem;">STIT Ihsanul Fikri</span>
+            <span class="badge" style="background: #3b82f6; color: #ffffff; font-weight: 800; font-size: 0.74rem;">Yayasan Tarbiyatul Mukmin Pabelan</span>
             <div style="font-size: 0.72rem; opacity: 0.85; margin-top: 3px;">Pabelan, Kec. Mungkid, Magelang</div>
           </div>
         </div>
@@ -2542,7 +2541,7 @@ export class ModalManager {
 
     footer.innerHTML = `
       <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-        <span style="font-size: 0.78rem; color: var(--text-light);">STIT Ihsanul Fikri &bull; Tata Kelola Akun Institusi</span>
+        <span style="font-size: 0.78rem; color: var(--text-light);">Yayasan Tarbiyatul Mukmin Pabelan &bull; Tata Kelola Akun Institusi</span>
         <button class="btn btn-secondary" id="btn-close-admin-mgmt">Tutup</button>
       </div>
     `;
@@ -3017,7 +3016,7 @@ export class ModalManager {
                 Formulir Pendaftaran Akun Mahasiswa Mandiri
               </div>
               <div style="font-size: 0.76rem; color: #1e40af; margin-top: 2px;">
-                Institut STIT Ihsanul Fikri Pabelan Magelang &bull; T.A. ${state.activeSemester || '2026/2027 Ganjil'}
+                Yayasan Tarbiyatul Mukmin Pabelan Magelang &bull; T.A. ${state.activeSemester || '2026/2027 Ganjil'}
               </div>
             </div>
           </div>
@@ -3329,7 +3328,7 @@ export class ModalManager {
     title.innerHTML = `💳 Catat / Bayar Tagihan Mahasiswa`;
     body.innerHTML = `
       <div style="font-size: 0.82rem; color: var(--text-light); margin-bottom: 16px;">
-        Entri pencatatan setoran transfer manual, pembayaran tunai kasir, atau pelunasan tagihan perkuliahan STIT Ihsanul Fikri.
+        Entri pencatatan setoran transfer manual, pembayaran tunai kasir, atau pelunasan tagihan perkuliahan Yayasan Tarbiyatul Mukmin Pabelan.
       </div>
       <form id="form-custom-payment" style="display: flex; flex-direction: column; gap: 14px;">
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
@@ -3438,7 +3437,7 @@ export class ModalManager {
         paymentType: category,
         senderBank: method === 'TRANSFER_BANK_BSI' ? 'Bank Syariah Indonesia (BSI)' : method === 'KASIR_TUNAI' ? 'Kasir Tunai' : 'QRIS',
         senderAccountName: studentName,
-        destinationBank: 'Bank BSI 1056405743 an. STIT IHSANUL FIKRI',
+        destinationBank: 'Bank BSI 1056405743 an. YAYASAN TARBIYATUL MUKMIN PABELAN',
         invoiceId: invoiceId || null,
         notes: notes || `Pembayaran ${category} via ${method}`
       });
@@ -3640,7 +3639,7 @@ export class ModalManager {
               </div>
             </div>
             <span class="badge" style="background: #0284c7; color: #ffffff; font-weight: 800; padding: 4px 10px; font-size: 0.74rem;">
-              STIT Ihsanul Fikri
+              Yayasan Tarbiyatul Mukmin Pabelan
             </span>
           </div>
 
@@ -3971,7 +3970,7 @@ export class ModalManager {
             </div>
 
             <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.18); display: flex; justify-content: space-between; font-size: 0.78rem; opacity: 0.95; flex-wrap: wrap; gap: 8px;">
-              <div>🏦 Rekening VA BSI: <strong style="font-family: var(--font-mono); color: #a7f3d0;">1056405743</strong> a.n. <strong>STIT IHSANUL FIKRI</strong></div>
+              <div>🏦 Rekening VA BSI: <strong style="font-family: var(--font-mono); color: #a7f3d0;">1056405743</strong> a.n. <strong>YAYASAN TARBIYATUL MUKMIN PABELAN</strong></div>
               <div>📅 Jatuh Tempo: <strong>${formatDate(dueDateVal)}</strong></div>
             </div>
           </div>
@@ -4267,7 +4266,7 @@ export class ModalManager {
           const waNumber = cleanPhone.startsWith('0') ? '62' + cleanPhone.slice(1) : cleanPhone;
           const waMessage = `Assalamu'alaikum Wr. Wb.\n` +
             `Yth. Sdr/i *${selectedStudent.name}* (NIM: ${selectedStudent.nim})\n` +
-            `Program Studi ${selectedStudent.prodi} — STIT Ihsanul Fikri\n\n` +
+            `Program Studi ${selectedStudent.prodi} — Yayasan Tarbiyatul Mukmin Pabelan\n\n` +
             `Berikut rincian tagihan perkuliahan resmi Anda untuk semester *${selectedSemester}*:\n` +
             `• No. Tagihan: *${createdInvoice.id}*\n` +
             `• Skema Beasiswa: *${finalSch.name}*\n` +
@@ -4278,10 +4277,10 @@ export class ModalManager {
             `Pembayaran dapat ditransfer melalui:\n` +
             `*Bank Syariah Indonesia (BSI)*\n` +
             `Nomor Rekening / VA: *1056405743*\n` +
-            `Atas Nama: *STIT IHSANUL FIKRI*\n\n` +
+            `Atas Nama: *YAYASAN TARBIYATUL MUKMIN PABELAN*\n\n` +
             `Bukti pembayaran dapat diunggah melalui Portal Mahasiswa SIMPEL-IF.\n` +
             `Jazakumullah Khairan Katsiran.\n` +
-            `— Bagian Keuangan STIT Ihsanul Fikri`;
+            `— Bagian Keuangan Yayasan Tarbiyatul Mukmin Pabelan`;
 
           const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(waMessage)}`;
 

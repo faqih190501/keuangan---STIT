@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Formatting Utilities
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { PRODI, STATUS_TAGIHAN, SCHOLARSHIP_TYPES } from '../models.js';

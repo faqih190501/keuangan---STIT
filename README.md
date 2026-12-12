@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/images/logo.png" alt="Logo STIT Ihsanul Fikri" width="100" height="100" style="border-radius: 16px;">
+  <img src="./assets/images/logo.png" alt="Logo Yayasan Tarbiyatul Mukmin Pabelan" width="100" height="100" style="border-radius: 16px;">
   <h1>SIMPEL-IF (Sistem Informasi Manajemen Pembayaran Elektronik Ihsanul Fikri)</h1>
-  <p><strong>Sekolah Tinggi Ilmu Tarbiyah (STIT) Ihsanul Fikri Pabelan Magelang</strong></p>
+  <p><strong>Yayasan Tarbiyatul Mukmin Pabelan Magelang</strong></p>
 
   <p>
     <a href="http://simpel-if.my.id/"><img src="https://img.shields.io/badge/Live_Portal-simpel--if.my.id-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portal"></a>
@@ -13,7 +13,7 @@
 
   <p>
     <strong>📞 Hotline & WhatsApp Admin:</strong> <a href="https://wa.me/6282342307414"><code>082342307414</code></a> &bull; 
-    <strong>🏦 Rekening / VA Resmi:</strong> Bank BSI <code>1056405743</code> a.n. STIT IHSANUL FIKRI
+    <strong>🏦 Rekening / VA Resmi:</strong> Bank BSI <code>1056405743</code> a.n. YAYASAN TARBIYATUL MUKMIN PABELAN
   </p>
 </div>
 
@@ -38,7 +38,7 @@ Aplikasi dapat langsung diakses secara publik melalui domain resmi berikut:
 
 ## 📊 Integrasi Pangkalan Data Google Spreadsheet
 
-Sistem memuat pangkalan data resmi STIT Ihsanul Fikri dengan rincian:
+Sistem memuat pangkalan data resmi Yayasan Tarbiyatul Mukmin Pabelan dengan rincian:
 
 | Program Studi / Angkatan | Sheet Sumber | Jumlah Mahasiswa | Komponen Biaya Utama |
 | :--- | :--- | :---: | :--- |
@@ -59,7 +59,7 @@ Sistem memuat pangkalan data resmi STIT Ihsanul Fikri dengan rincian:
 ### 2. 🎓 Portal Mahasiswa & Pembayaran Fleksibel
 * **Bebas Tentukan Nominal Pembayaran (*Custom Payment*)**: Mahasiswa dapat membayar dengan nominal berapapun sesuai kemampuan atau saldo rekening tanpa dipaksa membayar lunas satu invoice penuh.
 * **Pembayaran Mandiri Tanpa Menunggu Tagihan (*Self-Service Deposit*)**: Mahasiswa dapat berinisiatif melakukan transfer/setoran kapan saja sebelum invoice semester terbit.
-* **Rekening Eksklusif Bank Syariah Indonesia (BSI)**: Pembayaran terpusat pada Rekening resmi **Bank BSI: `1056405743`** an. STIT IHSANUL FIKRI.
+* **Rekening Eksklusif Bank Syariah Indonesia (BSI)**: Pembayaran terpusat pada Rekening resmi **Bank BSI: `1056405743`** an. YAYASAN TARBIYATUL MUKMIN PABELAN.
 * **Unggah Bukti Transfer & Riwayat**: Dilengkapi status verifikasi (*Menunggu Verifikasi*, *Terverifikasi*, *Ditolak*).
 * **Kwitansi Digital Sah & Cetak**: Download atau cetak bukti pembayaran resmi ber-QR Code dan tanda tangan digital bendahara.
 
@@ -145,7 +145,7 @@ SIMPEL-IF/
 ├── test-all-integrity.ps1      # Skrip Uji Integritas Komprehensif (50 Uji Validasi)
 ├── assets/
 │   └── images/
-│       └── logo.png            # Logo Resmi STIT Ihsanul Fikri
+│       └── logo.png            # Logo Resmi Yayasan Tarbiyatul Mukmin Pabelan
 ├── css/
 │   ├── variables.css           # Design Tokens & Skema Warna
 │   ├── layout.css              # Tata Letak Grid, Sidebar & Header
@@ -182,5 +182,5 @@ SIMPEL-IF/
 ---
 
 <div align="center">
-  <p>© 2026 <strong>STIT Ihsanul Fikri Pabelan Magelang</strong> &bull; Hak Cipta Dilindungi Undang-Undang.</p>
+  <p>© 2026 <strong>Yayasan Tarbiyatul Mukmin Pabelan Magelang</strong> &bull; Hak Cipta Dilindungi Undang-Undang.</p>
 </div>

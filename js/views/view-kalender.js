@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Kalender Akademik & Jadwal Finansial
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * Mendukung Tampilan Kalender Bulanan Interaktif, Gesture Geser (Swipe/Drag), & Linimasa Agenda
  */
 
@@ -164,7 +164,7 @@ export function renderKalenderView(container) {
               </span>
             </div>
             <p style="font-size: 0.84rem; color: var(--text-muted); margin: 4px 0 0;">
-              Pedoman resmi perkuliahan, pengisian KRS, pembayaran SPP/Heregistrasi, ujian semester, dan kegiatan akademik STIT Ihsanul Fikri
+              Pedoman resmi perkuliahan, pengisian KRS, pembayaran SPP/Heregistrasi, ujian semester, dan kegiatan akademik Yayasan Tarbiyatul Mukmin Pabelan
             </p>
           </div>
 
@@ -203,7 +203,7 @@ export function renderKalenderView(container) {
                 </span>
               </div>
               <div style="font-size: 0.88rem; font-weight: 800; color: var(--text-dark); margin-top: 3px;">
-                Penetapan Kalender Akademik STIT Ihsanul Fikri Tahun Akademik 2026/2027
+                Penetapan Kalender Akademik Yayasan Tarbiyatul Mukmin Pabelan Tahun Akademik 2026/2027
               </div>
               <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 2px;">
                 Ditetapkan di Magelang pada <strong>21 Agustus 2026</strong> oleh Ketua STIT-IF: <strong>Dr. Akhmad Kasban, Lc., M.S.I.</strong> (NIDN. 2103117902)
@@ -451,7 +451,7 @@ export function renderKalenderView(container) {
                   <div style="display: flex; align-items: center; gap: 16px; font-size: 0.76rem; color: var(--text-muted); flex-wrap: wrap;">
                     <div style="display: flex; align-items: center; gap: 5px;">
                       <span>📍</span>
-                      <span>${evt.location || 'Kampus STIT Ihsanul Fikri'}</span>
+                      <span>${evt.location || 'Kampus Yayasan Tarbiyatul Mukmin Pabelan'}</span>
                     </div>
                     <div style="display: flex; align-items: center; gap: 5px;">
                       <span>👥</span>
@@ -1219,7 +1219,7 @@ export function renderKalenderView(container) {
 
         <div class="form-group">
           <label class="form-label" for="event-location">Lokasi / Media Pelaksanaan</label>
-          <input type="text" class="form-control" id="event-location" placeholder="Contoh: Kampus STIT IF / Online SIMPEL-IF" value="${isEdit ? eventToEdit.location : 'Kampus STIT Ihsanul Fikri'}">
+          <input type="text" class="form-control" id="event-location" placeholder="Contoh: Kampus STIT IF / Online SIMPEL-IF" value="${isEdit ? eventToEdit.location : 'Kampus Yayasan Tarbiyatul Mukmin Pabelan'}">
         </div>
 
         <div class="form-group">
@@ -1306,10 +1306,10 @@ export function renderKalenderView(container) {
     let icsContent = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//STIT Ihsanul Fikri//SIMPEL-IF Academic Calendar//ID',
+      'PRODID:-//Yayasan Tarbiyatul Mukmin Pabelan//SIMPEL-IF Academic Calendar//ID',
       'CALSCALE:GREGORIAN',
       'METHOD:PUBLISH',
-      'X-WR-CALNAME:Kalender Akademik STIT Ihsanul Fikri',
+      'X-WR-CALNAME:Kalender Akademik Yayasan Tarbiyatul Mukmin Pabelan',
       'X-WR-TIMEZONE:Asia/Jakarta'
     ];
 
@@ -1327,7 +1327,7 @@ export function renderKalenderView(container) {
       icsContent.push(`DTEND;VALUE=DATE:${endClean}`);
       icsContent.push(`SUMMARY:${evt.title.replace(/[,;]/g, ' ')}`);
       icsContent.push(`DESCRIPTION:${(evt.description || '').replace(/[,;\n]/g, ' ')}`);
-      icsContent.push(`LOCATION:${(evt.location || 'STIT Ihsanul Fikri').replace(/[,;]/g, ' ')}`);
+      icsContent.push(`LOCATION:${(evt.location || 'Yayasan Tarbiyatul Mukmin Pabelan').replace(/[,;]/g, ' ')}`);
       icsContent.push(`CATEGORIES:${evt.category}`);
       icsContent.push('STATUS:CONFIRMED');
       icsContent.push('END:VEVENT');

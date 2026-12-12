@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Portal Mahasiswa View
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * Fitur:
  * - Kebebasan Menentukan Nominal Pembayaran (Tanpa Paksaan & Fleksibel Penuh)
  * - Pembayaran Tagihan Semester (Lunas / Cicilan Bebas / Kustom Nominal)
@@ -60,7 +60,7 @@ export function renderMahasiswaPortal(container) {
 
   // Generate dynamic QRIS SVG payload
   function getQrisSvg(amount, refId = 'INV') {
-    const qrisPayload = `00020101021226600016ID.CO.QRIS.WWW01189360098800000000000215ID1020268809123520454995303360540${amount}5802ID5918STIT IHSANUL FIKRI6008MAGELANG61055610062${refId}6304`;
+    const qrisPayload = `00020101021226600016ID.CO.QRIS.WWW01189360098800000000000215ID1020268809123520454995303360540${amount}5802ID5933YAYASAN TARBIYATUL MUKMIN PABELAN6008MAGELANG61055610062${refId}6304`;
     return generateQRCodeSVG(qrisPayload, 175);
   }
 
@@ -337,7 +337,7 @@ export function renderMahasiswaPortal(container) {
               </div>
               <div>
                 <h4 style="font-size: 1.12rem; font-weight: 900; color: #14532d; margin: 0;">Alhamdulillah! Tagihan Semester Ini Telah Lunas</h4>
-                <p style="font-size: 0.82rem; color: #166534; margin: 4px 0 0;">Pembayaran Anda telah tervalidasi secara resmi pada sistem pangkalan data STIT Ihsanul Fikri.</p>
+                <p style="font-size: 0.82rem; color: #166534; margin: 4px 0 0;">Pembayaran Anda telah tervalidasi secara resmi pada sistem pangkalan data Yayasan Tarbiyatul Mukmin Pabelan.</p>
                 <div style="display: flex; align-items: center; gap: 12px; margin-top: 6px; font-size: 0.76rem; color: #15803d; font-family: var(--font-mono); font-weight: 700; flex-wrap: wrap;">
                   <span>No. Kwitansi: <strong>${currentInvoice.receiptNumber}</strong></span>
                   <span>&bull;</span>
@@ -467,7 +467,7 @@ export function renderMahasiswaPortal(container) {
                   </div>
 
                   <div style="font-size: 0.86rem; font-weight: 900; color: #0f172a; margin-bottom: 2px;">
-                    STIT IHSANUL FIKRI
+                    YAYASAN TARBIYATUL MUKMIN PABELAN
                   </div>
                   <div style="font-size: 0.68rem; color: #64748b; font-family: var(--font-mono); margin-bottom: 12px;">
                     NMID: ID102026880912 &bull; A01
@@ -528,7 +528,7 @@ export function renderMahasiswaPortal(container) {
                     <span style="font-size: 1.8rem;">🌙</span>
                     <div>
                       <div style="font-size: 1.15rem; font-weight: 900; color: #ffffff;">Bank Syariah Indonesia (BSI)</div>
-                      <div style="font-size: 0.74rem; color: #a7f3d0;">Layanan Virtual Account Resmi STIT Ihsanul Fikri</div>
+                      <div style="font-size: 0.74rem; color: #a7f3d0;">Layanan Virtual Account Resmi Yayasan Tarbiyatul Mukmin Pabelan</div>
                     </div>
                   </div>
                   <span style="background: rgba(255,255,255,0.25); color: #ffffff; font-size: 0.7rem; padding: 4px 10px; border-radius: 6px; font-weight: 800;">
@@ -557,7 +557,7 @@ export function renderMahasiswaPortal(container) {
                 </div>
 
                 <div style="font-size: 0.78rem; color: #e6fffa;">
-                  Atas Nama: <strong style="color: #ffffff; text-decoration: underline;">STIT IHSANUL FIKRI - ${currentStudent.name.toUpperCase()}</strong>
+                  Atas Nama: <strong style="color: #ffffff; text-decoration: underline;">YAYASAN TARBIYATUL MUKMIN PABELAN - ${currentStudent.name.toUpperCase()}</strong>
                 </div>
               </div>
 
@@ -582,7 +582,7 @@ export function renderMahasiswaPortal(container) {
                   </div>
                   <div style="font-size: 1.65rem; font-weight: 900; font-family: var(--font-mono); color: #0f172a; margin: 8px 0 6px;">1056405743</div>
                   <div style="font-size: 0.8rem; color: #166534; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-                    <span>Atas Nama: <strong>STIT IHSANUL FIKRI</strong></span>
+                    <span>Atas Nama: <strong>YAYASAN TARBIYATUL MUKMIN PABELAN</strong></span>
                     <button type="button" class="btn-copy-rek" data-rek="1056405743" style="background: #16a34a; border: none; color: #ffffff; font-weight: 800; font-size: 0.78rem; padding: 4px 12px; border-radius: 6px; cursor: pointer;">📋 Salin No. Rekening BSI</button>
                   </div>
                 </div>
@@ -749,7 +749,7 @@ export function renderMahasiswaPortal(container) {
               <div style="text-align: center; background: #fafafa; border: 2px solid #e2e8f0; border-radius: var(--radius-xl); padding: 20px 16px; max-width: 320px; margin: 0 auto;">
                 <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1.5px solid #dc2626; padding-bottom: 8px; margin-bottom: 12px;">
                   <div style="font-weight: 900; font-size: 1.25rem; color: #dc2626;">QRIS</div>
-                  <div style="font-size: 0.65rem; color: #64748b; text-align: right;">PEMBAYARAN MANDIRI<br><strong>STIT IHSANUL FIKRI</strong></div>
+                  <div style="font-size: 0.65rem; color: #64748b; text-align: right;">PEMBAYARAN MANDIRI<br><strong>YAYASAN TARBIYATUL MUKMIN PABELAN</strong></div>
                 </div>
                 <div style="font-size: 0.86rem; font-weight: 900; color: #0f172a;" id="mandiri-qris-cat-display">Tabungan / SPP Mandiri</div>
                 <div style="font-size: 0.68rem; color: #64748b; font-family: var(--font-mono); margin-bottom: 10px;">NMID: ID102026880912</div>
@@ -821,7 +821,7 @@ export function renderMahasiswaPortal(container) {
               <div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border: 1.5px solid #86efac; border-radius: var(--radius-xl); padding: 16px 20px; margin-bottom: 16px;">
                 <div style="font-size: 0.74rem; color: #166534; font-weight: 800;">BANK SYARIAH INDONESIA (BSI)</div>
                 <div style="font-size: 1.5rem; font-weight: 900; font-family: var(--font-mono); color: #0f172a; margin: 4px 0;">1056405743</div>
-                <div style="font-size: 0.78rem; color: #166534;">a.n. <strong>STIT IHSANUL FIKRI</strong></div>
+                <div style="font-size: 0.78rem; color: #166534;">a.n. <strong>YAYASAN TARBIYATUL MUKMIN PABELAN</strong></div>
               </div>
 
               <form id="form-mandiri-manual">
@@ -883,7 +883,7 @@ export function renderMahasiswaPortal(container) {
       <div class="card-header" style="flex-wrap: wrap; gap: 12px;">
         <div class="card-title-group">
           <h3 class="card-title" style="font-size: 1.05rem; font-weight: 800;">📜 Riwayat Pembayaran & Kwitansi Seluruh Semester</h3>
-          <p class="card-subtitle">Semua catatan tagihan semester dan pembayaran mandiri Anda di STIT Ihsanul Fikri</p>
+          <p class="card-subtitle">Semua catatan tagihan semester dan pembayaran mandiri Anda di Yayasan Tarbiyatul Mukmin Pabelan</p>
         </div>
       </div>
 
@@ -948,7 +948,7 @@ export function renderMahasiswaPortal(container) {
         <div>
           <h4 style="font-size: 1rem; font-weight: 900; color: #065f46; margin: 0;">Butuh Bantuan Pembayaran atau Informasi Beasiswa?</h4>
           <p style="font-size: 0.78rem; color: #047857; margin: 3px 0 0;">
-            Layanan Keuangan & BAAK STIT Ihsanul Fikri siap membantu Anda pada hari kerja (Senin - Sabtu, 08:00 - 15:30 WIB).
+            Layanan Keuangan & BAAK Yayasan Tarbiyatul Mukmin Pabelan siap membantu Anda pada hari kerja (Senin - Sabtu, 08:00 - 15:30 WIB).
           </p>
         </div>
       </div>
@@ -1409,7 +1409,7 @@ export function renderMahasiswaPortal(container) {
         senderBank,
         senderAccountName: senderName,
         senderAccountNumber: senderAcc,
-        destinationBank: 'Bank BSI (No. Rek 1056405743 a.n. STIT Ihsanul Fikri)',
+        destinationBank: 'Bank BSI (No. Rek 1056405743 a.n. Yayasan Tarbiyatul Mukmin Pabelan)',
         amount,
         proofImage: selectedImageData,
         planType: selectedPayAmount >= remainingAmount ? 'FULL' : 'CUSTOM'

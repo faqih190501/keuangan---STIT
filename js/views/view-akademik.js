@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Modul Direktori Mahasiswa & Pengguna Terdaftar
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from '../state.js';

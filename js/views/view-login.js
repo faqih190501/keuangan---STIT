@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Portal Login Mahasiswa & Admin
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from '../state.js';
@@ -23,7 +23,7 @@ export function renderLoginView(container) {
 
         <div style="position: relative; z-index: 1;">
           <div style="display: inline-block; position: relative; margin-bottom: 12px;">
-            <img src="./assets/images/logo.png" alt="Logo STIT Ihsanul Fikri" style="width: 84px; height: 84px; border-radius: 22px; object-fit: contain; box-shadow: 0 10px 25px -5px rgba(15, 30, 60, 0.4), 0 0 0 3px rgba(255,255,255,0.9); background: #0f1e3c; padding: 5px; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            <img src="./assets/images/logo.png" alt="Logo Yayasan Tarbiyatul Mukmin Pabelan" style="width: 84px; height: 84px; border-radius: 22px; object-fit: contain; box-shadow: 0 10px 25px -5px rgba(15, 30, 60, 0.4), 0 0 0 3px rgba(255,255,255,0.9); background: #0f1e3c; padding: 5px; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
             <span class="pulsing-dot pulsing-dot-green" style="position: absolute; bottom: 4px; right: 4px; border: 2px solid #ffffff;" title="Sistem Aktif Online"></span>
           </div>
 
@@ -34,7 +34,7 @@ export function renderLoginView(container) {
           <h1 style="font-size: 1.55rem; font-weight: 900; color: var(--primary-950); letter-spacing: -0.4px; margin: 0; display: flex; align-items: center; justify-content: center; gap: 8px;">
             <span>SIMPEL-IF</span>
             <span style="font-size: 1rem; color: #94a3b8; font-weight: 400;">&bull;</span>
-            <span class="gradient-text-primary">STIT Ihsanul Fikri</span>
+            <span class="gradient-text-primary">Yayasan Tarbiyatul Mukmin Pabelan</span>
           </h1>
 
           <p style="font-size: 0.84rem; color: var(--text-muted); max-width: 600px; margin: 5px auto 0; line-height: 1.5;">
@@ -43,7 +43,7 @@ export function renderLoginView(container) {
 
           <!-- Decorative Feature Chips -->
           <div style="margin-top: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;">
-            <span class="ornament-feature-chip" style="border-color: #a7f3d0; color: #065f46;"><span style="color: #059669;">🕌</span> STIT Ihsanul Fikri Magelang</span>
+            <span class="ornament-feature-chip" style="border-color: #a7f3d0; color: #065f46;"><span style="color: #059669;">🕌</span> Yayasan Tarbiyatul Mukmin Pabelan Magelang</span>
             <span class="ornament-feature-chip">💳 BSI Virtual Account (1056405743)</span>
             <span class="ornament-feature-chip">🎓 9 Skema Subsidi Beasiswa</span>
             <span class="ornament-feature-chip" style="border-color: #fde68a; color: #92400e;"><span style="color: #d97706;">۞</span> Amanah, Syar'i & Berkah</span>
@@ -59,7 +59,7 @@ export function renderLoginView(container) {
               </a>
             </div>
             <span style="color: #86efac;">&bull;</span>
-            <a href="https://www.stitihsanulfikri.ac.id/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; color: #15803d; font-weight: 800; text-decoration: underline;" title="Buka Website Resmi STIT Ihsanul Fikri">
+            <a href="https://www.stitihsanulfikri.ac.id/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; color: #15803d; font-weight: 800; text-decoration: underline;" title="Buka Website Resmi Yayasan Tarbiyatul Mukmin Pabelan">
               <span>🌐</span> <span>www.stitihsanulfikri.ac.id ↗</span>
             </a>
           </div>
@@ -448,7 +448,7 @@ export function renderLoginView(container) {
       // If neither matches
       window.simpelToast.show(
         'Akun Tidak Ditemukan',
-        `NIM atau Username "${identifier}" belum terdaftar di sistem STIT Ihsanul Fikri. Silakan hubungi Admin di 082342307414.`,
+        `NIM atau Username "${identifier}" belum terdaftar di sistem Yayasan Tarbiyatul Mukmin Pabelan. Silakan hubungi Admin di 082342307414.`,
         'danger'
       );
     });
@@ -467,7 +467,7 @@ export function renderLoginView(container) {
               📞
             </div>
             <h4 style="font-size: 1.1rem; font-weight: 800; color: var(--text-dark); margin: 0;">Butuh Bantuan Akses SIMPEL-IF?</h4>
-            <p style="font-size: 0.82rem; color: var(--text-muted); margin: 6px 0 0;">Layanan Administrasi BAAK & Keuangan STIT Ihsanul Fikri</p>
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin: 6px 0 0;">Layanan Administrasi BAAK & Keuangan Yayasan Tarbiyatul Mukmin Pabelan</p>
           </div>
 
           <div style="background: #f8fafc; border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 16px; margin-bottom: 18px; font-size: 0.84rem; display: flex; flex-direction: column; gap: 10px;">
@@ -499,7 +499,7 @@ export function renderLoginView(container) {
         }
         if (overlay) overlay.classList.add('active');
       } else {
-        alert('Informasi Bantuan Login & Akun STIT Ihsanul Fikri:\n\n1. Login Mahasiswa: Masukkan NIM dan password akun Anda.\n2. Login Admin: Masukkan username dan password admin resmi.\n\nUntuk bantuan login, reset password, dan administrasi hubungi Admin di nomor:\n082342307414 (WhatsApp / Telepon)');
+        alert('Informasi Bantuan Login & Akun Yayasan Tarbiyatul Mukmin Pabelan:\n\n1. Login Mahasiswa: Masukkan NIM dan password akun Anda.\n2. Login Admin: Masukkan username dan password admin resmi.\n\nUntuk bantuan login, reset password, dan administrasi hubungi Admin di nomor:\n082342307414 (WhatsApp / Telepon)');
       }
     });
   }

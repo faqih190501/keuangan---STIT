@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Data Models & Constants
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 export const PRODI = {

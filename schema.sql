@@ -1,5 +1,5 @@
 -- ==============================================================================
--- SIMPEL-IF STIT Ihsanul Fikri Magelang
+-- SIMPEL-IF Yayasan Tarbiyatul Mukmin Pabelan Magelang
 -- Database Schema for cPanel MySQL / MariaDB
 -- Character Set: utf8mb4 / Collation: utf8mb4_unicode_ci
 -- ==============================================================================

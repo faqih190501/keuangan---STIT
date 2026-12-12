@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Chart Engine (Canvas-based Visual Analytics)
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { formatRupiah } from './formatters.js';

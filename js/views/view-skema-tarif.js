@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Modul Konfigurasi Skema Beasiswa & Tarif (Fitur Utama Bendahara / Admin)
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from '../state.js';

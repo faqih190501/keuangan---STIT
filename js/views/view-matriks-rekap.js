@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Modul Matriks Rekapitulasi Google Spreadsheet
- * STIT Ihsanul Fikri Pabelan Magelang
+ * Yayasan Tarbiyatul Mukmin Pabelan Magelang
  * Menampilkan data terstruktur sesuai sheet resmi: BKPI 2026, PIAUD 2026, Multi-Semester (2020-2025), & As-Syamil.
  */
 
@@ -70,7 +70,7 @@ export function renderMatriksRekapView(container) {
             </span>
           </div>
           <p style="font-size: 0.82rem; color: var(--text-light); margin-top: 5px; max-width: 800px;">
-            Pangkalan data terpadu penerimaan mahasiswa baru (PMB 2026), status pendaftaran (Rp 200.000), daftar ulang (Rp 450.000), SPP semester 1–10, dan rekapitulasi mutasi Bank BSI <code>1056405743</code> a.n. STIT IHSANUL FIKRI.
+            Pangkalan data terpadu penerimaan mahasiswa baru (PMB 2026), status pendaftaran (Rp 200.000), daftar ulang (Rp 450.000), SPP semester 1–10, dan rekapitulasi mutasi Bank BSI <code>1056405743</code> a.n. YAYASAN TARBIYATUL MUKMIN PABELAN.
           </p>
         </div>
         <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
@@ -125,7 +125,7 @@ export function renderMatriksRekapView(container) {
           <div class="stat-content">
             <span class="stat-label">Rekening Resmi Institusi</span>
             <span class="stat-value" style="font-size: 1.15rem; letter-spacing: 0.5px;">BSI 1056405743</span>
-            <span class="stat-subtext">a.n. STIT IHSANUL FIKRI</span>
+            <span class="stat-subtext">a.n. YAYASAN TARBIYATUL MUKMIN PABELAN</span>
           </div>
           <div class="stat-icon-wrapper">🏦</div>
         </div>

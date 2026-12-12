@@ -1,6 +1,6 @@
 /* ==========================================================================
    SIMPEL-IF Comprehensive Responsive Engine (Mobile HP & Laptop / Desktop)
-   Institusi: STIT Ihsanul Fikri Magelang
+   Institusi: Yayasan Tarbiyatul Mukmin Pabelan Magelang
    Standards: Modern Responsive Web Design, iOS Safe Areas, WCAG 2.1 Touch Targets
    ========================================================================== */
 
@@ -930,7 +930,7 @@ html {
   }
 
   /* Login Header Hero */
-  body[data-view="view-login"] img[alt*="STIT Ihsanul Fikri"] {
+  body[data-view="view-login"] img[alt*="Yayasan Tarbiyatul Mukmin Pabelan"] {
     width: 64px !important;
     height: 64px !important;
   }

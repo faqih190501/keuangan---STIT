@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Role-Based Access Control (RBAC) & Navigation Manager
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * Hanya 2 peran utama: ADMIN (Pengelola/Keuangan) & MAHASISWA (Portal Mahasiswa)
  */
 

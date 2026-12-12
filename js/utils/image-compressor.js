@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Image Compression Utility
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * 
  * Mengompresi file foto/gambar di sisi klien (browser) secara otomatis
  * sebelum disimpan ke state / localStorage / database, menjaga keterbacaan

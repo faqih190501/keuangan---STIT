@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Billing & Scholarship Engine
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from './state.js';
@@ -466,7 +466,7 @@ export class BillingEngine {
         senderBank: senderData.senderBank || 'Bank BSI',
         senderAccountName: senderData.senderAccountName || student.name.toUpperCase(),
         senderAccountNumber: senderData.senderAccountNumber || '1056405743',
-        destinationBank: 'Bank BSI - STIT Ihsanul Fikri (No. Rek 1056405743)',
+        destinationBank: 'Bank BSI - Yayasan Tarbiyatul Mukmin Pabelan (No. Rek 1056405743)',
         proofImage: senderData.proofImage || 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80',
         status: 'PENDING',
         notes: `Pembayaran Mandiri: ${categoryLabel}. ${notes}`,
@@ -538,7 +538,7 @@ export class BillingEngine {
       senderBank: transferData.senderBank || 'Bank BSI',
       senderAccountName: transferData.senderAccountName || student.name.toUpperCase(),
       senderAccountNumber: transferData.senderAccountNumber || '1234567890',
-      destinationBank: transferData.destinationBank || 'Bank BSI - STIT Ihsanul Fikri (No. Rek 1056405743)',
+      destinationBank: transferData.destinationBank || 'Bank BSI - Yayasan Tarbiyatul Mukmin Pabelan (No. Rek 1056405743)',
       proofImage: transferData.proofImage || 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80',
       status: 'PENDING',
       notes: transferData.notes || 'Pembayaran SPP dan Heregistrasi Semester Aktif',
@@ -571,7 +571,7 @@ export class BillingEngine {
     if (state.currentRole !== 'ADMIN') {
       return { 
         success: false, 
-        message: 'Akses Ditolak: Hanya Admin / Bendahara STIT Ihsanul Fikri yang berwenang menyetujui pembayaran dan menerbitkan kwitansi resmi.' 
+        message: 'Akses Ditolak: Hanya Admin / Bendahara Yayasan Tarbiyatul Mukmin Pabelan yang berwenang menyetujui pembayaran dan menerbitkan kwitansi resmi.' 
       };
     }
 
@@ -671,7 +671,7 @@ export class BillingEngine {
     if (state.currentRole !== 'ADMIN') {
       return { 
         success: false, 
-        message: 'Akses Ditolak: Hanya Admin / Bendahara STIT Ihsanul Fikri yang berwenang menolak verifikasi pembayaran.' 
+        message: 'Akses Ditolak: Hanya Admin / Bendahara Yayasan Tarbiyatul Mukmin Pabelan yang berwenang menolak verifikasi pembayaran.' 
       };
     }
 
@@ -765,7 +765,7 @@ export class BillingEngine {
     const newScheme = {
       id,
       name: newSchemeData.name,
-      description: newSchemeData.description || 'Skema beasiswa resmi STIT Ihsanul Fikri',
+      description: newSchemeData.description || 'Skema beasiswa resmi Yayasan Tarbiyatul Mukmin Pabelan',
       discountType: newSchemeData.discountType || 'PERCENT',
       discountValue: Number(newSchemeData.discountValue) || 0,
       targetComponents: newSchemeData.targetComponents || ['SPP'],
@@ -926,7 +926,7 @@ export class BillingEngine {
     if (state.currentRole !== 'ADMIN') {
       return { 
         success: false, 
-        message: 'Akses Ditolak: Hanya Admin / Bendahara STIT Ihsanul Fikri yang berwenang mengesahkan pelunasan pembayaran kasir.' 
+        message: 'Akses Ditolak: Hanya Admin / Bendahara Yayasan Tarbiyatul Mukmin Pabelan yang berwenang mengesahkan pelunasan pembayaran kasir.' 
       };
     }
 

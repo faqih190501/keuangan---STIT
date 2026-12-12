@@ -1,7 +1,7 @@
 <?php
 /**
  * SIMPEL-IF State Synchronization with cPanel MySQL
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 require_once __DIR__ . '/db.php';
@@ -283,7 +283,7 @@ if ($method === 'POST') {
                     ':sbank' => $v['senderBank'] ?? 'Bank BSI',
                     ':sacc_name' => $v['senderAccountName'] ?? null,
                     ':sacc_no' => $v['senderAccountNumber'] ?? null,
-                    ':dbank' => $v['destinationBank'] ?? 'Bank BSI - STIT Ihsanul Fikri',
+                    ':dbank' => $v['destinationBank'] ?? 'Bank BSI - Yayasan Tarbiyatul Mukmin Pabelan',
                     ':proof' => !empty($v['proofImage']) ? (strlen($v['proofImage']) > 1000 ? substr($v['proofImage'], 0, 500) . '...[COMPRESSED_DATA]' : $v['proofImage']) : null,
                     ':status' => $v['status'] ?? 'PENDING',
                     ':notes' => $v['notes'] ?? null,

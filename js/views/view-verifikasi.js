@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Manual Payment Verification Queue View
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from '../state.js';
@@ -17,7 +17,7 @@ export function renderVerifikasiView(container) {
         <div style="font-size: 3.2rem; margin-bottom: 12px;">🔒</div>
         <h3 style="color: #991b1b; font-size: 1.3rem; font-weight: 900; margin-bottom: 8px;">Akses Terbatas: Khusus Admin & Bendahara</h3>
         <p style="color: #7f1d1d; font-size: 0.86rem; max-width: 500px; margin: 0 auto 24px; line-height: 1.5;">
-          Sesuai SOP Keuangan STIT Ihsanul Fikri, <strong>hanya Admin Keuangan / Bendahara</strong> yang memiliki wewenang untuk menyetujui, menolak, dan menerbitkan kwitansi sah atas bukti transfer manual mahasiswa.
+          Sesuai SOP Keuangan Yayasan Tarbiyatul Mukmin Pabelan, <strong>hanya Admin Keuangan / Bendahara</strong> yang memiliki wewenang untuk menyetujui, menolak, dan menerbitkan kwitansi sah atas bukti transfer manual mahasiswa.
         </p>
         <button class="btn btn-primary" id="btn-redirect-portal-mhs" style="font-weight: 800; padding: 10px 22px;">
           Kembali ke Portal Mahasiswa &rarr;
@@ -142,7 +142,7 @@ function renderVerifRows(verifs, filterVal) {
     const senderBankName = v.senderBank || 'Bank Syariah Indonesia (BSI)';
     const senderAccName = v.senderAccountName || v.studentName;
     const senderAccNum = v.senderAccountNumber || ('52' + String(v.studentNim).padStart(8, '0'));
-    const destBankRaw = v.destinationBank || v.bankDestination || 'BSI 1056405743 an. STIT IHSANUL FIKRI';
+    const destBankRaw = v.destinationBank || v.bankDestination || 'BSI 1056405743 an. YAYASAN TARBIYATUL MUKMIN PABELAN';
     const destBankShort = destBankRaw.split('-')[0].trim();
     const proofImg = v.proofImage || v.proofImageUrl;
 
@@ -235,7 +235,7 @@ function attachVerifActions(container) {
       const studentName = btn.getAttribute('data-student');
       const amount = Number(btn.getAttribute('data-amount')) || 0;
 
-      const confirmApprove = confirm(`Setujui pembayaran transfer manual untuk ${studentName} sebesar ${formatRupiah(amount)}?\n\nKwitansi resmi STIT Ihsanul Fikri akan langsung diterbitkan.`);
+      const confirmApprove = confirm(`Setujui pembayaran transfer manual untuk ${studentName} sebesar ${formatRupiah(amount)}?\n\nKwitansi resmi Yayasan Tarbiyatul Mukmin Pabelan akan langsung diterbitkan.`);
       if (confirmApprove) {
         const res = BillingEngine.approveManualPayment(verifId, 'Bukti transfer valid dan sesuai dengan mutasi rekening BSI STIT-IF.');
         if (res.success) {

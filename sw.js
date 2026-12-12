@@ -1,11 +1,11 @@
 /**
  * SIMPEL-IF Service Worker
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * Offline caching & multiplatform PWA support
  * Version: 5.5.1
  */
 
-const CACHE_NAME = 'simpel-if-v5.5.2';
+const CACHE_NAME = 'simpel-if-v5.5.3';
 
 const STATIC_ASSETS = [
   './',

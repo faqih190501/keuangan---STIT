@@ -1,9 +1,9 @@
 @echo off
-title SIMPEL-IF - STIT Ihsanul Fikri
+title SIMPEL-IF - Yayasan Tarbiyatul Mukmin Pabelan
 color 1F
 cls
 echo ====================================================================
-echo             SIMPEL-IF - STIT IHSANUL FIKRI MAGELANG
+echo             SIMPEL-IF - YAYASAN TARBIYATUL MUKMIN PABELAN MAGELANG
 echo       Sistem Informasi Manajemen Pembayaran Elektronik
 echo ====================================================================
 echo.

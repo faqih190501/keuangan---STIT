@@ -1,6 +1,6 @@
-# Comprehensive Integrity and Verification Script for SIMPEL-IF STIT Ihsanul Fikri
+# Comprehensive Integrity and Verification Script for SIMPEL-IF Yayasan Tarbiyatul Mukmin Pabelan
 Write-Host "==================================================================" -ForegroundColor Cyan
-Write-Host " SIMPEL-IF STIT IHSANUL FIKRI - COMPREHENSIVE INTEGRITY TEST" -ForegroundColor Cyan
+Write-Host " SIMPEL-IF YAYASAN TARBIYATUL MUKMIN PABELAN - COMPREHENSIVE INTEGRITY TEST" -ForegroundColor Cyan
 Write-Host "==================================================================" -ForegroundColor Cyan
 
 $passed = 0

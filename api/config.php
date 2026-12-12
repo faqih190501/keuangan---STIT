@@ -1,7 +1,7 @@
 <?php
 /**
  * SIMPEL-IF cPanel Database Configuration Bridge
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 header('Content-Type: application/json; charset=utf-8');

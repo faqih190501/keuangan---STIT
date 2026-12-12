@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Modul Verifikator QR Code & Keaslian Kwitansi
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from '../state.js';
@@ -27,7 +27,7 @@ export function renderQrValidatorView(container) {
         </div>
         <h2 style="font-size: 1.4rem; font-weight: 900; color: var(--text-dark); letter-spacing: -0.3px;">Pusat Validasi Dokumen & QR Code Kwitansi</h2>
         <p style="font-size: 0.84rem; color: var(--text-muted); max-width: 620px; margin: 6px auto 0; line-height: 1.5;">
-          Layanan publik resmi <strong><a href="https://www.stitihsanulfikri.ac.id/" target="_blank" rel="noopener" style="color: var(--primary-800); text-decoration: underline;">STIT Ihsanul Fikri (Pabelan, Mungkid, Magelang)</a></strong> untuk memverifikasi keaslian, integritas kriptografis, dan status penerimaan kas pada kwitansi pembayaran kuliah mahasiswa.
+          Layanan publik resmi <strong><a href="https://www.stitihsanulfikri.ac.id/" target="_blank" rel="noopener" style="color: var(--primary-800); text-decoration: underline;">Yayasan Tarbiyatul Mukmin Pabelan (Pabelan, Mungkid, Magelang)</a></strong> untuk memverifikasi keaslian, integritas kriptografis, dan status penerimaan kas pada kwitansi pembayaran kuliah mahasiswa.
         </p>
       </div>
 
@@ -234,7 +234,7 @@ export function renderQrValidatorView(container) {
               <h3 style="font-size: 1.3rem; font-weight: 900; color: ${isFull ? '#065f46' : '#0c4a6e'}; margin: 2px 0;">
                 ${isFull ? 'DOKUMEN ASLI & TERVERIFIKASI LUNAS SAH' : 'DOKUMEN ASLI & SAH (ANGSURAN / CICILAN RESMI)'}
               </h3>
-              <p style="font-size: 0.78rem; color: ${isFull ? '#166534' : '#075985'};">Kwitansi ini sah dan tercatat resmi pada Pangkalan Data Keuangan STIT Ihsanul Fikri.</p>
+              <p style="font-size: 0.78rem; color: ${isFull ? '#166534' : '#075985'};">Kwitansi ini sah dan tercatat resmi pada Pangkalan Data Keuangan Yayasan Tarbiyatul Mukmin Pabelan.</p>
             </div>
           </div>
 
@@ -300,11 +300,11 @@ export function renderQrValidatorView(container) {
             <div>
               <div style="font-size: 0.74rem; font-weight: 800; color: #b91c1c; text-transform: uppercase; letter-spacing: 0.5px;">HASIL VALIDASI</div>
               <h3 style="font-size: 1.25rem; font-weight: 900; color: #991b1b; margin: 2px 0;">DOKUMEN TIDAK DITEMUKAN / TIDAK VALID</h3>
-              <p style="font-size: 0.78rem; color: #7f1d1d;">Nomor kwitansi atau token QR "<strong>${clean}</strong>" tidak terdaftar dalam basis data transaksi sah STIT Ihsanul Fikri.</p>
+              <p style="font-size: 0.78rem; color: #7f1d1d;">Nomor kwitansi atau token QR "<strong>${clean}</strong>" tidak terdaftar dalam basis data transaksi sah Yayasan Tarbiyatul Mukmin Pabelan.</p>
             </div>
           </div>
           <p style="font-size: 0.8rem; color: #475569; margin-top: 10px;">
-            Pastikan Anda memasukkan nomor kwitansi yang benar (format: <code>KW-IF/YYYY/MM/XXXX</code>). Jika Anda menduga adanya indikasi pemalsuan bukti bayar, segera laporkan ke Bagian Keuangan STIT Ihsanul Fikri.
+            Pastikan Anda memasukkan nomor kwitansi yang benar (format: <code>KW-IF/YYYY/MM/XXXX</code>). Jika Anda menduga adanya indikasi pemalsuan bukti bayar, segera laporkan ke Bagian Keuangan Yayasan Tarbiyatul Mukmin Pabelan.
           </p>
         </div>
       `;

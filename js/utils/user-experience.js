@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF User Experience & Accessibility Enhancer
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * Features:
  * 1. Global Spotlight Command Palette (Ctrl+K / ⌘K)
  * 2. Interactive Help Hub & Quick Start Guide (Panduan Interaktif Mahasiswa & Admin)
@@ -117,7 +117,7 @@ export class UserExperienceHelper {
         </div>
         <div class="spotlight-footer">
           <div class="spotlight-hint"><span>Navigasi:</span> <kbd>↑</kbd> <kbd>↓</kbd> <span>Pilih:</span> <kbd>Enter</kbd> <span>Tutup:</span> <kbd>Esc</kbd></div>
-          <div class="spotlight-brand">SIMPEL-IF STIT Ihsanul Fikri</div>
+          <div class="spotlight-brand">SIMPEL-IF Yayasan Tarbiyatul Mukmin Pabelan</div>
         </div>
       </div>
     `;
@@ -231,7 +231,7 @@ export class UserExperienceHelper {
       { id: 'view-akademik', title: 'Master Data Mahasiswa & Prodi', desc: 'Pangkalan data mahasiswa, ubah identitas, reset PIN & ekspor CSV', icon: '📚', type: 'PAGE' },
       { id: 'view-kalender', title: 'Kalender Akademik & Jadwal', desc: 'Jadwal KRS, batas akhir pembayaran UTS/UAS, wisuda, dan her-registrasi', icon: '📅', type: 'PAGE' },
       { id: 'view-laporan', title: 'Rekapitulasi Laporan Keuangan', desc: 'Laporan arus kas, neraca penerimaan prodi BKPI & PIAUD, dan cetak', icon: '📈', type: 'PAGE' },
-      { id: 'view-qr-validator', title: 'Validasi QR Kwitansi Resmi', desc: 'Cek keaslian dokumen kwitansi ber-QR Code STIT Ihsanul Fikri', icon: '🛡️', type: 'PAGE' },
+      { id: 'view-qr-validator', title: 'Validasi QR Kwitansi Resmi', desc: 'Cek keaslian dokumen kwitansi ber-QR Code Yayasan Tarbiyatul Mukmin Pabelan', icon: '🛡️', type: 'PAGE' },
       { id: 'view-audit-log', title: 'Audit Trail & Log Transaksi', desc: 'Rekam jejak seluruh aktivitas finansial dan keamanan sistem', icon: '📜', type: 'PAGE' },
       { id: 'view-login', title: 'Portal Login & Pendaftaran', desc: 'Halaman masuk mahasiswa/admin dan registrasi mahasiswa baru (PMB)', icon: '🔑', type: 'PAGE' }
     ];
@@ -259,7 +259,7 @@ export class UserExperienceHelper {
           if (window.simpelRouter) window.simpelRouter.refreshCurrentView();
         }
       }, type: 'ACTION' },
-      { title: 'Salin Rekening Bank BSI STIT-IF', desc: 'Salin No. Rekening BSI: 1056405743 a.n STIT Ihsanul Fikri', icon: '💳', action: () => this.copyToClipboard('1056405743', 'Rekening BSI'), type: 'ACTION' },
+      { title: 'Salin Rekening Bank BSI STIT-IF', desc: 'Salin No. Rekening BSI: 1056405743 a.n Yayasan Tarbiyatul Mukmin Pabelan', icon: '💳', action: () => this.copyToClipboard('1056405743', 'Rekening BSI'), type: 'ACTION' },
       { title: 'Buka Website Resmi STIT-IF', desc: 'Kunjungi https://www.stitihsanulfikri.ac.id/', icon: '🌐', action: () => window.open('https://www.stitihsanulfikri.ac.id/', '_blank'), type: 'ACTION' },
       { title: 'Bantuan WhatsApp Admin', desc: 'Hubungi hotline admin STIT-IF di 082342307414', icon: '💬', action: () => window.open('https://wa.me/6282342307414?text=Halo%20Admin%20STIT%20Ihsanul%20Fikri,%20saya%20butuh%20bantuan%20SIMPEL-IF', '_blank'), type: 'HELP' },
       { title: 'Panduan Penggunaan Interaktif', desc: 'Buka panduan langkah demi langkah penggunaan SIMPEL-IF', icon: '📖', action: () => this.openHelpCenterModal('PANDUAN'), type: 'HELP' }
@@ -451,7 +451,7 @@ export class UserExperienceHelper {
                   SIMPEL-IF mendukung 3 saluran resmi:
                   <br>&bull; <strong>QRIS Dinamis</strong> (Bisa scan via GoPay, OVO, Dana, ShopeePay, BCA, BSI Mobile).
                   <br>&bull; <strong>Virtual Account Bank BSI</strong> (Contoh: <code>900202486209012</code>).
-                  <br>&bull; <strong>Transfer Rekening Manual Bank BSI</strong>: <code>1056405743</code> a.n STIT Ihsanul Fikri.
+                  <br>&bull; <strong>Transfer Rekening Manual Bank BSI</strong>: <code>1056405743</code> a.n Yayasan Tarbiyatul Mukmin Pabelan.
                 </p>
               </div>
             </div>
@@ -610,7 +610,7 @@ export class UserExperienceHelper {
             </div>
 
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 12px 16px; font-size: 0.78rem; color: var(--text-light); text-align: center;">
-              📍 Kampus STIT Ihsanul Fikri: Pabelan 1, Pabelan, Kec. Mungkid, Kabupaten Magelang, Jawa Tengah 56512
+              📍 Kampus Yayasan Tarbiyatul Mukmin Pabelan: Pabelan 1, Pabelan, Kec. Mungkid, Kabupaten Magelang, Jawa Tengah 56512
             </div>
           </div>
         </div>

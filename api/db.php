@@ -1,7 +1,7 @@
 <?php
 /**
  * SIMPEL-IF PDO MySQL Database Connection & Auto-Migration
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 require_once __DIR__ . '/config.php';

@@ -1,7 +1,7 @@
 <?php
 /**
  * SIMPEL-IF Database Connection Test Endpoint
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 require_once __DIR__ . '/db.php';

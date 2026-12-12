@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Multiplatform UI & Progressive Web App (PWA) Engine
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * Cross-Platform Ergonomics: Android, iOS, Windows, macOS, Linux, Tablet, Mobile & Desktop
  */
 
@@ -247,7 +247,7 @@ export class MultiplatformHelper {
         </div>
         <div style="padding: 10px 14px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; font-size: 0.82rem; color: #1d4ed8; display: flex; align-items: center; gap: 8px;">
           <span>📱</span>
-          <span>Aplikasi terinstal otomatis di laci aplikasi (App Drawer) Anda dengan ikon resmi STIT Ihsanul Fikri.</span>
+          <span>Aplikasi terinstal otomatis di laci aplikasi (App Drawer) Anda dengan ikon resmi Yayasan Tarbiyatul Mukmin Pabelan.</span>
         </div>
       `;
     } else {

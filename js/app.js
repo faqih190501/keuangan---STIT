@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Main Application Entry Point & Router
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from './state.js';
@@ -532,7 +532,7 @@ function bootstrapApp() {
             <div style="width: 64px; height: 64px; border-radius: 16px; background: #0f1e3c; padding: 6px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 16px;">
               <img src="./assets/images/logo.png" alt="Logo" style="width: 100%; height: 100%; object-fit: contain;">
             </div>
-            <h2 style="font-size: 1.3rem; font-weight: 800; color: #1e3a8a; margin: 0 0 6px;">SIMPEL-IF STIT Ihsanul Fikri</h2>
+            <h2 style="font-size: 1.3rem; font-weight: 800; color: #1e3a8a; margin: 0 0 6px;">SIMPEL-IF Yayasan Tarbiyatul Mukmin Pabelan</h2>
             <p style="font-size: 0.85rem; color: #64748b; margin: 0 auto 20px; max-width: 380px;">Sistem sedang menyinkronkan pembaruan terkini. Klik tombol di bawah untuk menyegarkan tampilan.</p>
             <button onclick="window.location.reload(true)" style="background: linear-gradient(135deg, #1e40af, #2563eb); color: #fff; border: none; padding: 10px 24px; border-radius: 8px; font-weight: 800; cursor: pointer; font-size: 0.9rem; box-shadow: 0 4px 12px rgba(37,99,235,0.3);">
               🔄 Segarkan Tampilan (Refresh)

@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF QR Code Engine & Receipt Token Validator
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 /**

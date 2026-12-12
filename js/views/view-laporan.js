@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Modul Rekapitulasi & Pelaporan Keuangan
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  */
 
 import { appState } from '../state.js';
@@ -15,7 +15,7 @@ export function renderLaporanView(container) {
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-wrap: wrap; gap: 16px;">
       <div>
         <h2 style="font-size: 1.25rem; font-weight: 800; color: var(--text-dark);">📊 Rekapitulasi & Laporan Keuangan Kuliah</h2>
-        <p style="font-size: 0.8rem; color: var(--text-light);">Laporan penyerapan dana beasiswa, realisasi kas, dan audit piutang per prodi STIT Ihsanul Fikri.</p>
+        <p style="font-size: 0.8rem; color: var(--text-light);">Laporan penyerapan dana beasiswa, realisasi kas, dan audit piutang per prodi Yayasan Tarbiyatul Mukmin Pabelan.</p>
       </div>
       <div style="display: flex; gap: 10px;">
         <button class="btn btn-primary" id="btn-export-laporan-excel">

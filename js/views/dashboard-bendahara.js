@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF Dashboard Terpadu: Eksekutif Pimpinan & Operasional Keuangan
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * Menggabungkan analisis visual tingkat pimpinan, neraca komparasi prodi,
  * distribusi subsidi beasiswa, serta tata kelola operasional tagihan mahasiswa.
  */
@@ -98,7 +98,7 @@ export function renderDashboardBendahara(container) {
           <h2 style="font-size: 1.28rem; font-weight: 800; color: var(--text-dark); margin: 0;">👑 Dashboard Utama Admin</h2>
           <span class="badge badge-scholarship" style="font-size: 0.72rem;">Semester ${state.activeSemester}</span>
         </div>
-        <p style="font-size: 0.8rem; color: var(--text-light); margin-top: 4px;">Pusat komando tata kelola finansial, analisis neraca prodi BKPI & PIAUD, serapan beasiswa, dan operasional tagihan mahasiswa STIT Ihsanul Fikri.</p>
+        <p style="font-size: 0.8rem; color: var(--text-light); margin-top: 4px;">Pusat komando tata kelola finansial, analisis neraca prodi BKPI & PIAUD, serapan beasiswa, dan operasional tagihan mahasiswa Yayasan Tarbiyatul Mukmin Pabelan.</p>
       </div>
       <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
         <button class="btn btn-outline" id="btn-goto-matriks-rekap" style="font-weight: 800; color: #0284c7; border-color: #7dd3fc; background: #f0f9ff;">
@@ -216,7 +216,7 @@ export function renderDashboardBendahara(container) {
           <span class="stat-label">Total Subsidi Beasiswa</span>
           <span class="stat-value">${formatRupiah(totalDiscount)}</span>
           <span class="stat-subtext" style="color: #0284c7; font-weight: 600;">
-            Disalurkan oleh STIT Ihsanul Fikri
+            Disalurkan oleh Yayasan Tarbiyatul Mukmin Pabelan
           </span>
         </div>
         <div class="stat-icon-wrapper">🌟</div>
@@ -309,7 +309,7 @@ export function renderDashboardBendahara(container) {
       <div class="card-header">
         <div class="card-title-group">
           <h3 class="card-title">📑 Rincian Neraca Komparasi Finansial Program Studi</h3>
-          <p class="card-subtitle">Laporan ringkas efektivitas penagihan dan subsidi beasiswa STIT Ihsanul Fikri</p>
+          <p class="card-subtitle">Laporan ringkas efektivitas penagihan dan subsidi beasiswa Yayasan Tarbiyatul Mukmin Pabelan</p>
         </div>
       </div>
 
@@ -570,7 +570,7 @@ export function renderDashboardBendahara(container) {
           'Kepatuhan (%)': `${piaudRate}%`
         },
         {
-          'Program Studi': 'TOTAL INSTITUSI STIT IHSANUL FIKRI',
+          'Program Studi': 'TOTAL INSTITUSI YAYASAN TARBIYATUL MUKMIN PABELAN',
           'Total Mahasiswa': students.length,
           'Total Tagihan Bruto': totalGross,
           'Subsidi Beasiswa': totalDiscount,
@@ -768,7 +768,7 @@ function attachTableActionListeners(tbody, state) {
           amount: sisaBayar,
           method: 'KASIR_TUNAI',
           verifiedBy: state.currentUser?.name || 'Admin Bendahara',
-          notes: 'Pelunasan langsung kasir kampus STIT Ihsanul Fikri'
+          notes: 'Pelunasan langsung kasir kampus Yayasan Tarbiyatul Mukmin Pabelan'
         });
 
         if (res.success) {

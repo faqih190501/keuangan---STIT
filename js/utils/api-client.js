@@ -1,6 +1,6 @@
 /**
  * SIMPEL-IF cPanel Database Client Bridge
- * STIT Ihsanul Fikri
+ * Yayasan Tarbiyatul Mukmin Pabelan
  * Connects Frontend SPA directly to cPanel MySQL / MariaDB via REST API
  */
 

@@ -1,7 +1,7 @@
 {
-  "name": "SIMPEL-IF • STIT Ihsanul Fikri",
+  "name": "SIMPEL-IF • Yayasan Tarbiyatul Mukmin Pabelan",
   "short_name": "SIMPEL-IF",
-  "description": "Sistem Informasi Manajemen Pembayaran Elektronik, Beasiswa, dan Portal Akademik STIT Ihsanul Fikri Magelang",
+  "description": "Sistem Informasi Manajemen Pembayaran Elektronik, Beasiswa, dan Portal Akademik Yayasan Tarbiyatul Mukmin Pabelan Magelang",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
